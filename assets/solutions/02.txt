@@ -1,0 +1,6 @@
+# NIRUX III: recorded solutions for chamber 2, one line per difficulty.
+# Each letter is one tick (U R D L move, u r d l take in place, . wait),
+# a number after it repeats it. Found with: nirux-iii --solve 2
+easy: R2DR5LD2R3DRD2UR2D2R2D2L2DL2UL6U2L2D4U3R4DR8U4R6D3RD3
+normal: R2DR5LD2R3DRD2UR2D2R2D2L2DL2UL6U2L2D4U3R4DR8U4R8D5LRU8D8LD
+hard: R2DR5LD2R3DRD2UR2D2R2D2L2DL2UL6U2L2D4U3R4DR8U4R8D5LRU10L5DL6R6UR5D10LD

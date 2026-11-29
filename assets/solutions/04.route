@@ -1,0 +1,9 @@
+go 6 4
+push 1
+wait 15
+go 16 4
+push 1
+wait 15
+go 26 4
+push 1
+wait 15

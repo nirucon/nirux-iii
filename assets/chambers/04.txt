@@ -1,0 +1,30 @@
+# NIRUX III chamber
+name: DAEMON VAULT
+quota: 12 20 28
+time: 260 210 180
+music: fall
+look: slate
+echo: THE DAEMONS ##ARD MY SH#RDS.
+echo: CRUSH THEM. TAKE ME BA#K.
+tip: A CRUSHED DAEMON LEAVES NINE BITS.
+tip: PUSH THE BLOCK INTO THE SHAFT.
+size: 36x18
+map:
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+WP............*....................W
+W.....o..........o.*...............W
+W.....*......o..........*..........W
+W......o #.......o #.......o #.....W
+W......# #.......# #..o....# #.*...W
+W......# #...*...# #.......# #.....W
+W......#d#.......#d#o......#d#.....W
+W......# #..*....# #.......# #...*.W
+W......# #.......# #.......# #oo...W
+Wo....o###.....o*###*......###.....W
+W............o..............o......W
+W...........o..*...................W
+W.*....*..............*............W
+W..................o.......o.......W
+W................................X.W
+W.................................oW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW

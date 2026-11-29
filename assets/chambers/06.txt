@@ -1,0 +1,37 @@
+# NIRUX III chamber
+name: THE TRANSCODER
+quota: 16 22 28
+time: 300 240 200
+music: echoes
+look: ash
+echo: A TRANSCODER. OLD CORE #ORK.
+echo: WHAT FALLS THROUGH IS REMADE.
+reaper: THESE CHAMBERS ARE NOT MINE.
+reaper: BUT I WATCH THEM.
+tip: WAKE IT WITH A FALLING BLOCK. IT
+tip: TURNS WHAT FALLS THROUGH TO BITS.
+transcode: 30
+size: 44x22
+map:
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+WP.........................................W
+W..........................................W
+W..........o....o.o..........oo...o........W
+W.......o.................o.....o.o........W
+W.......o......................o.o.........W
+W.*.............o..o*..............o.......W
+W.............o.*........o...o...o.........W
+W.............o.o........o....o..oo........W
+W.................oo.o.o.........*.........W
+W.......oooooooooooooooooooooooooooo.......W
+W..........................................W
+W......#tttttttttttttttttttttttttttt#......W
+W......#                            #......W
+W.......                            #......W
+W.......                            #......W
+W......##############################......W
+W.................................o...*....W
+W.....*......o.*...o*..................o...W
+W.o.....*...........................o......W
+W.......................o*........o......X.W
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW

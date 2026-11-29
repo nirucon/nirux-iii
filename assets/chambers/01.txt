@@ -1,0 +1,23 @@
+# NIRUX III chamber
+name: THE SILENT BANK
+quota: 6 8 9
+time: 150 120 100
+music: dig
+look: rust
+echo: ##.. N#.U# .. #.##..## ..##
+echo: #..SH##DS.. ##..D##P.. ##
+tip: DIG WITH THE ARROWS. TAKE THE BITS.
+tip: BLOCKS FALL. NEVER STAND UNDER ONE.
+size: 20x11
+map:
+WWWWWWWWWWWWWWWWWWWW
+WP.......o....*...oW
+W..*.o......o...*..W
+W....o..*......o...W
+W.o.......##.......W
+W...*..o..##..*..o.W
+W..o.........o.....W
+W.*.....*.o......*.W
+W....o.......o.....W
+W.o....*....*.....XW
+WWWWWWWWWWWWWWWWWWWW

@@ -1,0 +1,15 @@
+avoid 14 1 55 24
+bits 8
+clear
+avoid 28 1 55 24
+waitopen 14 11
+go 15 11
+bits 18
+clear
+avoid 42 1 55 24
+waitopen 28 11
+go 29 11
+bits 28
+clear
+waitopen 42 11
+go 43 11

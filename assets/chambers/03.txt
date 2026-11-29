@@ -1,0 +1,28 @@
+# NIRUX III chamber
+name: THE ORPHANAGE
+quota: 12 15 18
+time: 240 190 160
+music: fall
+look: moss
+echo: NIR#X. I AM IN ##N PIECES.
+echo: ##. THE STATIC #ILLS THE #APS.
+tip: ORPHANS EXPLODE NEXT TO YOU.
+tip: DROP A BLOCK ON ONE: IT BLASTS WALLS.
+size: 32x16
+map:
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+WP............o..o.............W
+W.....o.*......................W
+Wo......o.     q      ...*..*..W
+W.......o.  ..*..*..  ...*.....W
+W.........  ########  .........W
+W..*......  #**..**#  ...o.....W
+W....o....  ########  .........W
+W*........      q     ........*W
+W...**...................*.o.*.W
+W.........................o.o..W
+W.*..o    ............    .*...W
+W.....q **............** q.....W
+W.....    .....o*..o..    *.*..W
+W*..........o*......o.o.....X.oW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW

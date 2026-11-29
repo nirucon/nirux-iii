@@ -1,0 +1,36 @@
+# NIRUX III chamber
+name: WHERE THE NOISE BEGINS
+quota: 30 40 48
+time: 300 240 200
+music: echoes
+look: ember
+echo: THE STATIC IS H#RE. IN ME.
+echo: SHUT IT IN AND IT ##LL BREAK.
+static: WE ARE THE NOISE OUTSIDE.
+static: WE FILL WHAT IS EMPTY.
+tip: SHUT THE STATIC IN: IT TURNS TO BITS.
+tip: LET IT GROW TOO BIG: DEAD BLOCKS.
+static_max: 90
+static_fast: 30
+size: 40x20
+map:
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+WP........o..o.....o.......W...........W
+W..............o.....*.....W...........W
+W.....*....................W....s......W
+W.....*...........*........W...........W
+W....*.....................W...........W
+W.....*.........o......o...W...........W
+W*.....*............o......W***********W
+W...o..............*.....*.W...........W
+W.o...........*.....*..................W
+W..o........o.....................o....W
+W..o......*.....o...o............*.....W
+Wo......................*....*.......*.W
+W.....*.*...o................*...*.o...W
+W...    q   ......o........*......ooo..W
+W*...*.................................W
+W.....o.....*..........................W
+W.........................*..........X.W
+W......*...............................W
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW

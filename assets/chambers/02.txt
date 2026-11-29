@@ -1,0 +1,26 @@
+# NIRUX III chamber
+name: LOOSE MEMORY
+quota: 10 13 15
+time: 200 160 130
+music: dig
+look: rust
+echo: N#RUX.. ##. ONE #HARD.. ##
+echo: ##. NI#E MOR#.. ##. DEEP#R
+tip: THINGS ROLL OFF BLOCKS AND WALLS.
+tip: HOLD AGAINST A BLOCK TO PUSH IT.
+size: 26x14
+map:
+WWWWWWWWWWWWWWWWWWWWWWWWWW
+WP......o.o.o......*.....W
+W..*....*ooo*......#..o..W
+W.......#####.....#*#..*.W
+W...o.............#####..W
+W..o*o....*...o..........W
+W.#####.......o....*.....W
+W.........o*o.........o..W
+W..*......###.....o.o....W
+W.....o........*..ooo..*.W
+W.o...*..........#####...W
+W....###...*..o.......*..W
+W..*...........o.....oX..W
+WWWWWWWWWWWWWWWWWWWWWWWWWW

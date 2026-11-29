@@ -1,0 +1,22 @@
+go 10 3
+push 1
+wait 15
+go 18 3
+push 1
+wait 15
+go 49 7
+cmds R17
+wait 10
+avoid 29 12 42 21
+avoid 46 24 70 34
+bits 45
+clear
+avoid 46 24 70 34
+go 36 23
+waitquiet
+bits 80
+clear
+waitopen 46 30
+go 47 30
+waitopen 56 30
+go 57 30
