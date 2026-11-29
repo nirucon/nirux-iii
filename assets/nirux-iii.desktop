@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=NIRUX III
+GenericName=Puzzle Game
+Comment=NIRUX III - Chambers of Doom: an original C64 style digging and falling-block puzzle game with its own SID-style music and a chamber editor
+Exec=nirux-iii
+Icon=nirux-iii
+Terminal=false
+Categories=Game;LogicGame;
+Keywords=c64;commodore;puzzle;digging;retro;sid;chiptune;editor;nirux;
+StartupNotify=false
+StartupWMClass=nirux-iii
