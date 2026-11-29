@@ -30,7 +30,8 @@ const K_ESC: u32 = 0xff1b;
 const TOP: i32 = 16;
 const BOTTOM: i32 = 10;
 
-/// The tiles a number key picks.
+/// The tiles a number key picks: 0 the exit, 1 dirt, 2 empty, 3 bedrock,
+/// 4 wall, 5 block, 6 bit, 7 orphan, 8 daemon, 9 the start.
 const QUICK: [u8; 10] = *b"X. W#o*qdP";
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -937,20 +938,21 @@ impl Editor {
                 Self::panel(fb, 20, 168, "HOW TO BUILD", GREEN);
                 let lines = [
                     ("ARROWS, PAD", "MOVE THE CURSOR"),
-                    ("FIRE, SPACE", "PAINT (HOLD AND MOVE)"),
-                    ("SHIFT, TAB, ] [", "NEXT, LAST TILE"),
-                    ("1 TO 0", "EXIT DIRT EMPTY ROCK"),
-                    ("", "WALL BLOCK BIT ORPHAN"),
-                    ("", "DAEMON START"),
+                    ("FIRE, SPACE", "PAINT; HOLD, MOVE"),
+                    ("SHIFT, TAB", "NEXT TILE"),
+                    ("1 2 3 4 5", "DIRT EMPTY ROCK"),
+                    ("", "WALL BLOCK"),
+                    ("6 7 8 9 0", "BIT ORPHAN DAEMON"),
+                    ("", "START EXIT"),
                     ("MOUSE", "LEFT PAINTS, RIGHT"),
-                    ("", "CLEARS, WHEEL TILES"),
-                    ("BACKSPACE, U", "CLEAR TILE, UNDO"),
-                    ("F2 F3 F4", "SAVE, PROPERTIES, CHECK"),
-                    ("F5, F6", "TRY IT OUT, ZOOM"),
+                    ("", "CLEARS, WHEEL TILE"),
+                    ("BACKSPACE, U", "CLEAR, UNDO"),
+                    ("F2 F3 F4", "SAVE, SET, CHECK"),
+                    ("F5 F6", "TRY IT, ZOOM"),
                     ("ESC, START", "THE EDITOR MENU"),
                 ];
                 for (i, (a, b)) in lines.iter().enumerate() {
-                    let y = 38 + i as i32 * 11;
+                    let y = 34 + i as i32 * 10;
                     fb.text(26, y, a, YELLOW);
                     fb.text(152, y, b, LGREY);
                 }
@@ -1011,7 +1013,12 @@ impl Editor {
                 }
             }
             fb.text(24, y, &label, if sel { YELLOW } else { LGREY });
-            let v: String = value.chars().take(20).collect();
+            let room = ((W - 48 - text_w(&label) - 8) / 8).max(0) as usize;
+            let v: String = if value.len() > room {
+                value.chars().skip(value.len() - room).collect()
+            } else {
+                value
+            };
             let col = if matches!(f, Field::Echo(_)) {
                 LGREEN
             } else if matches!(f, Field::Static(_)) {
@@ -1062,7 +1069,7 @@ impl Editor {
         } else {
             (self.new_w, self.new_h)
         };
-        let k = 1;
+        let k = if w <= 150 && h <= 29 { 2 } else { 1 };
         let (pw, ph) = (w as i32 * k, h as i32 * k);
         let (px, py) = ((W - pw) / 2, 120 + (60 - ph) / 2);
         if self.new_from > 0 {
@@ -1072,7 +1079,13 @@ impl Editor {
             fb.frame(px, py, pw, ph, GREY);
         }
         // One screen is 20 by 11.5 tiles.
-        fb.frame(px, py, 20, 12, if t % 20 < 10 { YELLOW } else { ORANGE });
+        fb.frame(
+            px,
+            py,
+            20 * k,
+            12 * k,
+            if t % 20 < 10 { YELLOW } else { ORANGE },
+        );
         fb.text_center(184, "THE YELLOW BOX IS ONE SCREEN", DGREY);
     }
 }

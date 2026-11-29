@@ -238,7 +238,7 @@ fn printable(s: &str, max: usize) -> String {
     s.to_ascii_uppercase()
         .chars()
         .map(|c| {
-            if c.is_ascii_alphanumeric() || " .,:-+/()'".contains(c) {
+            if c.is_ascii_alphanumeric() || " .,:-+/()'%".contains(c) {
                 c
             } else {
                 ' '

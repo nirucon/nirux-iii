@@ -577,7 +577,10 @@ fn snap_game(scr: &str, frames: u32) -> Result<game::Game, String> {
             g.stats.score = 41250;
             g.go(Scr::Entry);
         }
-        "ending" => g.go(Scr::Victory),
+        "ending" => {
+            g.stats.score = 187_350;
+            g.go(Scr::Victory);
+        }
         "credits" => {
             g.go(Scr::Victory);
             for _ in 0..1200 {
