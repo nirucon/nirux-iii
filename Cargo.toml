@@ -1,0 +1,29 @@
+[package]
+name = "nirux-iii"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "NIRUX III - Chambers of Doom, an original Commodore 64 style digging and falling-block puzzle game for the NIRUX desktop"
+license = "MIT"
+repository = "https://github.com/nirucon/nirux-iii"
+
+[[bin]]
+name = "nirux-iii"
+path = "src/main.rs"
+
+[dependencies]
+x11rb = { version = "0.13", features = ["shm", "render"] }
+libc = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
+
+[profile.dev]
+opt-level = 1
+
+[profile.test]
+opt-level = 2
