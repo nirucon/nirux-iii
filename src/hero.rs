@@ -1,6 +1,8 @@
 //! NIRUX, the hero: the guardian the Core made and woke when NULL took it.
 //! This file is the same in every NIRUX game (NIRUX II adds the side view).
 //! NIRUX III adds the small side view for its chambers (`tiny`).
+//! NIRUX IV adds the shield bearer to it (`Tiny::Hold`): both arms up,
+//! holding the visor's light drawn out into a beam over the helmet.
 //! No face and no voice; a pale helmet with a green chevron visor, a blue
 //! suit and a red scarf. These colours and shapes are the canon (see
 //! docs/LORE.md), so every NIRUX game draws the hero the same way.
@@ -447,6 +449,9 @@ pub enum Tiny {
     Push(f32),
     /// An arm raised: a shard taken.
     Cheer,
+    /// Both arms up, holding the shield's beam over the helmet (NIRUX IV);
+    /// the phase sways the arms as NIRUX runs with it.
+    Hold(f32),
 }
 
 /// NIRUX seen from the side at the size of one 16 pixel tile (NIRUX III):
@@ -575,10 +580,18 @@ fn tiny_body(fb: &mut Fb, x: i32, y: i32, pose: Tiny, f: i32, t: u32, scarf: u8)
         Tiny::Cheer => (fx(2), top - 7),
         Tiny::Walk(ph) => (fx(3 + stroke(ph).signum()), top + 5),
         Tiny::Stand => (fx(3), top + 5),
+        Tiny::Hold(ph) => (fx(5 + stroke(ph).signum().max(0)), top - 7),
     };
     fb.line(sx, sy, hx, hy, SUIT[1]);
     fb.line(sx, sy + 1, hx, hy + 1, SUIT[1]);
     fb.rect(hx.min(hx + f), hy, 2, 2, ARMOUR[1]);
+    if let Tiny::Hold(ph) = pose {
+        // The other arm, up on the near side of the helmet.
+        let hx2 = fx(-5 - stroke(ph + 0.5).signum().max(0));
+        fb.line(fx(-2), sy, hx2, top - 7, SUIT[2]);
+        fb.line(fx(-2), sy + 1, hx2, top - 6, SUIT[1]);
+        fb.rect(hx2.min(hx2 - f), top - 7, 2, 2, ARMOUR[1]);
+    }
     if let Tiny::Dig(d, p) = pose {
         // Sparks where the hand bites.
         if (p * 4.0) as i32 % 2 == 0 {
@@ -657,6 +670,8 @@ mod tests {
             Tiny::Dig(2, 0.9),
             Tiny::Push(0.5),
             Tiny::Cheer,
+            Tiny::Hold(0.0),
+            Tiny::Hold(0.6),
         ] {
             for f in [1, -1] {
                 let mut fb = Fb::new();

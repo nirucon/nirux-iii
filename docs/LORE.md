@@ -37,18 +37,21 @@ this file.
 
 The code is `src/hero.rs`: `hero::portrait` draws the portrait at any size,
 `hero::topdown` draws NIRUX on foot seen from above (NIRUX),
-`hero::side` draws NIRUX from the side (NIRUX II) and `hero::tiny` draws
-NIRUX from the side at the size of one tile, outlined (NIRUX III). A
-sequel copies the file and only adds to it.
+`hero::side` draws NIRUX from the side (NIRUX II), `hero::tiny` draws
+NIRUX from the side at the size of one tile, outlined (NIRUX III), and
+its pose `Tiny::Hold` has NIRUX holding the shield over the helmet with
+both arms (NIRUX IV). A sequel copies the file and only adds to it.
 
 ### What the canon gives the games
 
 - **The scarf is the life.** In NIRUX II every hit burns a piece of the
   scarf, and it is drawn that long on the hero. Shrines and threads mend
-  it. In NIRUX III every life lost burns a piece of it.
+  it. In NIRUX III every life lost burns a piece of it. In NIRUX IV a
+  piece burns every time ECHO's signal is lost.
 - **The visor sees.** The visor's light is a lamp in NIRUX II: it shows
   hidden ledges and holds ghosts still. In the dark chambers of NIRUX III
-  it is the only light there is.
+  it is the only light there is. In NIRUX IV its light is drawn out into
+  the shield, and in the dark walls it lights a cone above it.
 - **The chest diamond is the Core's mark.** Shrines in the Undercroft carry
   it, which is how NIRUX knows them. The bits of Deep Storage hold the
   same light.
@@ -65,6 +68,10 @@ When NULL vanished at the end of NIRUX II, it tore ECHO apart. ECHO's
 shards fell into Deep Storage, and ECHO fell silent. In NIRUX III every
 chamber holds one shard. ECHO's briefings start as broken noise and grow
 clearer with every shard NIRUX brings back, until ECHO is whole.
+
+In NIRUX IV ECHO is whole and, for the first time, NIRUX's partner: she
+is the signal, a pulse of green light, and NIRUX is the shield she comes
+back to. ECHO briefs in green as before, and speaks of "us".
 
 ## The enemy: NULL
 
@@ -85,7 +92,17 @@ returns.
   red, in the plural ("we fill what is empty"). In NIRUX III it seeps into
   the void ECHO left and spreads through Deep Storage as red noise: shut
   in, it breaks into bits; grown too big, it dies into dead memory blocks.
-  The last chamber is the Static itself.
+  The last chamber is the Static itself. In NIRUX IV it builds walls of
+  noise at the very edge of the world and lays siege to the Firewall.
+  It sends guardians against it: the Breacher, the Sandglass, the Bell
+  Daemon and the Forkbomb. The last guardian is the Static itself: a
+  wall of noise with one red eye.
+- **The Firewall** is the outer wall of the Core's world, beyond the
+  Outer Rim. Its stones never break. Outside it lies **the Edge**, where
+  there is only noise, and where the Static builds its walls. The siege
+  of the Firewall is the setting of NIRUX IV: the walls creep in at the
+  Outer Rim and over the Glass Dunes, seep down into the Undercroft and
+  Deep Storage, and are made at the Edge.
 - **The Undercroft** lies beneath the Core: the realm where deleted things
   go, old and dark. Terminated processes rise there as zombies, orphaned
   ones wander, and daemons rule. It is the setting of NIRUX II. Every night
@@ -100,19 +117,25 @@ returns.
   watches NIRUX in the Undercroft and reaps the risen dead. In the Kernel
   Crypt it walks with NIRUX ("I reap what NULL raises"), and at the end it
   takes what was left of NULL where nothing returns. It speaks in grey. In
-  Deep Storage it only watches ("these chambers are not mine").
+  Deep Storage it only watches ("these chambers are not mine"). In NIRUX
+  IV it walks the Undercroft again and gives NIRUX its edge: the scythe
+  is one of the shield's weapons.
 - **After NIRUX II:** NULL is gone, the Undercroft is quiet, and ECHO's
   voice is clear again. The guardian rests; "NIRUX will return".
 - **After NIRUX III:** the last shard is home and ECHO is whole again. The
   Static falls back into the noise outside everything. The guardian rests
   once more; "NIRUX will return".
+- **After NIRUX IV:** the Static falls back into the noise outside
+  everything once more, its walls crumble, and the Firewall holds. ECHO
+  keeps watch while the guardian rests; "NIRUX will return".
 
 ## The music
 
 The hero's motif is the **call**: D, A, then up to the high D, followed by
 a fall (`d5 a5 d6 | f6 d6 bb5` in the song notation). It is the core of
 "Legend of Nirux" (the prologue) and comes back in every NIRUX game, in
-the key and style of that game.
+the key and style of that game. In NIRUX IV it opens the title, it is
+"The Call" when the Static falls, and it is whole in the ending.
 
 ## The games
 
@@ -120,7 +143,8 @@ the key and style of that game.
 | --- | --- | --- |
 | I | NIRUX | released: a shooter in eight sectors, the [nirux-thegame](https://github.com/nirucon/nirux-thegame) repository |
 | II | NIRUX II - NIGHT OF THE DAEMONS | released: an action platformer in seven stages, the [nirux-ii](https://github.com/nirucon/nirux-ii) repository |
-| III | NIRUX III - CHAMBERS OF DOOM | a digging and falling-block puzzle game in ten chambers with a chamber editor, the [nirux-iii](https://github.com/nirucon/nirux-iii) repository |
+| III | NIRUX III - CHAMBERS OF DOOM | released: a digging and falling-block puzzle game in ten chambers with a chamber editor, the [nirux-iii](https://github.com/nirucon/nirux-iii) repository |
+| IV | NIRUX IV - THE FIREWALL | a paddle and ball game in five zones of seven walls, each with a guardian, the [nirux-iv](https://github.com/nirucon/nirux-iv) repository |
 
 Sequels are titled `NIRUX II - SUBTITLE`, `NIRUX III - SUBTITLE` and so
 on, and live in their own repositories as NIRUX extras. Each repository
