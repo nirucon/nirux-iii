@@ -51,7 +51,7 @@ jobs:
           test -f "$T/.local/share/applications/nirux-iii.desktop"
           test -f "$T/.local/share/icons/hicolor/scalable/apps/nirux-iii.svg"
       - name: Shell scripts
-        run: bash -n install.sh && bash -n uninstall.sh && sh -n tests/xvfb.sh
+        run: bash -n install.sh && bash -n uninstall.sh && bash -n tools/bundle.sh && sh -n tests/xvfb.sh
       - name: Keep the trace of a failed run
         if: failure()
         uses: actions/upload-artifact@v4
