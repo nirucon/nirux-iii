@@ -1,6 +1,6 @@
 [package]
 name = "nirux-iii"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 rust-version = "1.85"
 description = "NIRUX III - Chambers of Doom, an original Commodore 64 style digging and falling-block puzzle game for the NIRUX desktop"
