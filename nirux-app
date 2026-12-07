@@ -1,0 +1,6 @@
+# What NIRUX stages for nirux-iii as an app of a program generation (nirux
+# docs/design/gui-generations.md). Each source is a release asset listed in
+# SHA256SUMS; tools/bundle.sh publishes them and checks this file against them.
+bin nirux-iii
+desktop nirux-iii.desktop
+icon nirux-iii.svg
